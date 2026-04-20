@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1776249966573,
+      "tag": "0000_thankful_red_shift",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1776331289263,
+      "tag": "0001_elite_moondragon",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1776411521183,
+      "tag": "0002_ancient_sleeper",
+      "breakpoints": true
+    }
+  ]
+}
